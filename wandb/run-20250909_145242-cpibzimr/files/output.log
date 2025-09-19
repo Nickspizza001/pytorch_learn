@@ -1,0 +1,32 @@
+
+Epoch 9: 100%|██████████| 15/15 [00:00<00:00, 130.93it/s, v_num=zimr, train_loss=0.474, val_loss=0.465]
+  | Name    | Type                   | Params | Mode
+-----------------------------------------------------------
+0 | model   | BreastCancerClassifier | 321    | train
+1 | loss_fn | BCEWithLogitsLoss      | 0      | train
+-----------------------------------------------------------
+321       Trainable params
+0         Non-trainable params
+321       Total params
+0.001     Total estimated model params size (MB)
+6         Modules in train mode
+0         Modules in eval mode
+  | Name    | Type                   | Params | Mode
+-----------------------------------------------------------
+0 | model   | BreastCancerClassifier | 321    | train
+1 | loss_fn | BCEWithLogitsLoss      | 0      | train
+-----------------------------------------------------------
+321       Trainable params
+0         Non-trainable params
+321       Total params
+0.001     Total estimated model params size (MB)
+6         Modules in train mode
+0         Modules in eval mode
+[34m[1mwandb[39m[22m: [33mWARNING[39m Config item 'learning_rate' was locked by 'sweep' (ignored update).
+[34m[1mwandb[39m[22m: [33mWARNING[39m Config item 'hidden_layers' was locked by 'sweep' (ignored update).
+[34m[1mwandb[39m[22m: [33mWARNING[39m Config item 'hidden_neurons' was locked by 'sweep' (ignored update).
+/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:424: The 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=7` in the `DataLoader` to improve performance.
+/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:424: The 'train_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=7` in the `DataLoader` to improve performance.
+/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/lightning/pytorch/loops/fit_loop.py:298: The number of training batches (15) is smaller than the logging interval Trainer(log_every_n_steps=50). Set a lower value for log_every_n_steps if you want to see logs for the training epoch.
+`Trainer.fit` stopped: `max_epochs=10` reached.
+`Trainer.fit` stopped: `max_epochs=10` reached.

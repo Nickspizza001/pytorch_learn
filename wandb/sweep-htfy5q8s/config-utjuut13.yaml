@@ -1,0 +1,8 @@
+wandb_version: 1
+
+hidden_layers:
+  value: 1
+hidden_neurons:
+  value: 8
+learning_rate:
+  value: 0.006632581096105468

@@ -1,0 +1,321 @@
+2025-09-09 14:47:46,090 INFO    StreamThr :6731 [internal.py:wandb_internal():85] W&B internal server running at pid: 6731, started at: 2025-09-09 14:47:46.089125
+2025-09-09 14:47:46,090 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: status
+2025-09-09 14:47:46,212 INFO    WriterThread:6731 [datastore.py:open_for_write():87] open: ./wandb/run-20250909_144746-owzd0aas/run-owzd0aas.wandb
+2025-09-09 14:47:46,212 DEBUG   SenderThread:6731 [sender.py:send():391] send: header
+2025-09-09 14:47:46,213 DEBUG   SenderThread:6731 [sender.py:send():391] send: run
+2025-09-09 14:47:46,214 INFO    SenderThread:6731 [sender.py:_setup_resume():761] checking resume status for global-chem/breast-cancer-classification/owzd0aas
+2025-09-09 14:47:46,785 INFO    SenderThread:6731 [dir_watcher.py:__init__():211] watching files in: ./wandb/run-20250909_144746-owzd0aas/files
+2025-09-09 14:47:46,785 INFO    SenderThread:6731 [sender.py:_start_run_threads():1200] run started: owzd0aas with start time 1757422066.089316
+2025-09-09 14:47:46,790 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: check_version
+2025-09-09 14:47:46,790 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: check_version
+2025-09-09 14:47:46,888 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: run_start
+2025-09-09 14:47:46,897 DEBUG   HandlerThread:6731 [system_info.py:__init__():26] System info init
+2025-09-09 14:47:46,897 DEBUG   HandlerThread:6731 [system_info.py:__init__():41] System info init done
+2025-09-09 14:47:46,897 INFO    HandlerThread:6731 [system_monitor.py:start():194] Starting system monitor
+2025-09-09 14:47:46,897 INFO    SystemMonitor:6731 [system_monitor.py:_start():158] Starting system asset monitoring threads
+2025-09-09 14:47:46,897 INFO    HandlerThread:6731 [system_monitor.py:probe():214] Collecting system info
+2025-09-09 14:47:46,898 INFO    SystemMonitor:6731 [interfaces.py:start():188] Started cpu monitoring
+2025-09-09 14:47:46,899 INFO    SystemMonitor:6731 [interfaces.py:start():188] Started disk monitoring
+2025-09-09 14:47:46,901 INFO    SystemMonitor:6731 [interfaces.py:start():188] Started gpuapple monitoring
+2025-09-09 14:47:46,902 INFO    SystemMonitor:6731 [interfaces.py:start():188] Started memory monitoring
+2025-09-09 14:47:46,903 INFO    SystemMonitor:6731 [interfaces.py:start():188] Started network monitoring
+2025-09-09 14:47:47,016 ERROR   HandlerThread:6731 [gpu_apple.py:probe():176] GPU stats error: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+Traceback (most recent call last):
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/sdk/internal/system/assets/gpu_apple.py", line 164, in probe
+    subprocess.check_output(command, universal_newlines=True)
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+2025-09-09 14:47:47,019 DEBUG   HandlerThread:6731 [system_info.py:probe():152] Probing system
+2025-09-09 14:47:47,022 DEBUG   HandlerThread:6731 [gitlib.py:_init_repo():56] git repository is invalid
+2025-09-09 14:47:47,022 DEBUG   HandlerThread:6731 [system_info.py:probe():200] Probing system done
+2025-09-09 14:47:47,022 DEBUG   HandlerThread:6731 [system_monitor.py:probe():223] {'os': 'macOS-15.5-arm64-arm-64bit', 'python': '3.12.2', 'heartbeatAt': '2025-09-09T12:47:47.019119', 'startedAt': '2025-09-09T12:47:46.034359', 'docker': None, 'cuda': None, 'args': (), 'state': 'running', 'program': '<python with no main file>', 'codePathLocal': None, 'host': 'Sefunmis-MacBook-Air.local', 'username': 'sefunmibodun', 'executable': '/Users/sefunmibodun/anaconda3/envs/dami/bin/python', 'cpu_count': 8, 'cpu_count_logical': 8, 'disk': {'/': {'total': 228.27386474609375, 'used': 224.09978866577148}}, 'gpuapple': {'type': 'arm', 'vendor': 'Apple'}, 'memory': {'total': 8.0}}
+2025-09-09 14:47:47,023 INFO    HandlerThread:6731 [system_monitor.py:probe():224] Finished collecting system info
+2025-09-09 14:47:47,023 INFO    HandlerThread:6731 [system_monitor.py:probe():227] Publishing system info
+2025-09-09 14:47:47,023 DEBUG   HandlerThread:6731 [system_info.py:_save_conda():209] Saving list of conda packages installed into the current environment
+2025-09-09 14:47:47,121 ERROR   gpuapple  :6731 [gpu_apple.py:sample():110] GPU stats error: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+Traceback (most recent call last):
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/sdk/internal/system/assets/gpu_apple.py", line 64, in sample
+    subprocess.check_output(command, universal_newlines=True)
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+2025-09-09 14:47:47,788 INFO    Thread-12 :6731 [dir_watcher.py:_on_file_created():271] file/dir created: ./wandb/run-20250909_144746-owzd0aas/files/conda-environment.yaml
+2025-09-09 14:47:49,236 ERROR   gpuapple  :6731 [gpu_apple.py:sample():110] GPU stats error: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+Traceback (most recent call last):
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/sdk/internal/system/assets/gpu_apple.py", line 64, in sample
+    subprocess.check_output(command, universal_newlines=True)
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+2025-09-09 14:47:51,352 ERROR   gpuapple  :6731 [gpu_apple.py:sample():110] GPU stats error: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+Traceback (most recent call last):
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/sdk/internal/system/assets/gpu_apple.py", line 64, in sample
+    subprocess.check_output(command, universal_newlines=True)
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+2025-09-09 14:47:53,466 ERROR   gpuapple  :6731 [gpu_apple.py:sample():110] GPU stats error: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+Traceback (most recent call last):
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/sdk/internal/system/assets/gpu_apple.py", line 64, in sample
+    subprocess.check_output(command, universal_newlines=True)
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+2025-09-09 14:47:54,689 DEBUG   HandlerThread:6731 [system_info.py:_save_conda():224] Saving conda packages done
+2025-09-09 14:47:54,690 INFO    HandlerThread:6731 [system_monitor.py:probe():229] Finished publishing system info
+2025-09-09 14:47:54,697 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: status_report
+2025-09-09 14:47:54,697 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: keepalive
+2025-09-09 14:47:54,698 DEBUG   SenderThread:6731 [sender.py:send():391] send: files
+2025-09-09 14:47:54,698 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-metadata.json with policy now
+2025-09-09 14:47:54,818 INFO    Thread-12 :6731 [dir_watcher.py:_on_file_modified():288] file/dir modified: ./wandb/run-20250909_144746-owzd0aas/files/conda-environment.yaml
+2025-09-09 14:47:54,818 INFO    Thread-12 :6731 [dir_watcher.py:_on_file_created():271] file/dir created: ./wandb/run-20250909_144746-owzd0aas/files/wandb-metadata.json
+2025-09-09 14:47:54,936 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: python_packages
+2025-09-09 14:47:54,936 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: python_packages
+2025-09-09 14:47:54,937 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: stop_status
+2025-09-09 14:47:54,937 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: internal_messages
+2025-09-09 14:47:54,937 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: stop_status
+2025-09-09 14:47:55,180 INFO    wandb-upload_0:6731 [upload_job.py:push():130] Uploaded file /var/folders/fp/n6tyvsqs38bcnkzxj_x61ctw0000gn/T/tmp9rzm_olzwandb/4kxzo0f4-wandb-metadata.json
+2025-09-09 14:47:55,189 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: partial_history
+2025-09-09 14:47:55,218 DEBUG   SenderThread:6731 [sender.py:send():391] send: telemetry
+2025-09-09 14:47:55,218 DEBUG   SenderThread:6731 [sender.py:send():391] send: telemetry
+2025-09-09 14:47:55,218 DEBUG   SenderThread:6731 [sender.py:send():391] send: metric
+2025-09-09 14:47:55,218 DEBUG   SenderThread:6731 [sender.py:send():391] send: telemetry
+2025-09-09 14:47:55,218 DEBUG   SenderThread:6731 [sender.py:send():391] send: metric
+2025-09-09 14:47:55,218 WARNING SenderThread:6731 [sender.py:send_metric():1417] Seen metric with glob (shouldn't happen)
+2025-09-09 14:47:55,218 DEBUG   SenderThread:6731 [sender.py:send():391] send: config
+2025-09-09 14:47:55,219 DEBUG   SenderThread:6731 [sender.py:send():391] send: metric
+2025-09-09 14:47:55,219 DEBUG   SenderThread:6731 [sender.py:send():391] send: metric
+2025-09-09 14:47:55,219 DEBUG   SenderThread:6731 [sender.py:send():391] send: history
+2025-09-09 14:47:55,219 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: summary_record
+2025-09-09 14:47:55,220 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:55,286 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: partial_history
+2025-09-09 14:47:55,286 DEBUG   SenderThread:6731 [sender.py:send():391] send: history
+2025-09-09 14:47:55,286 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: summary_record
+2025-09-09 14:47:55,286 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:55,385 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: partial_history
+2025-09-09 14:47:55,385 DEBUG   SenderThread:6731 [sender.py:send():391] send: history
+2025-09-09 14:47:55,385 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: summary_record
+2025-09-09 14:47:55,386 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:55,417 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: partial_history
+2025-09-09 14:47:55,417 DEBUG   SenderThread:6731 [sender.py:send():391] send: metric
+2025-09-09 14:47:55,417 DEBUG   SenderThread:6731 [sender.py:send():391] send: history
+2025-09-09 14:47:55,417 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: summary_record
+2025-09-09 14:47:55,418 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:55,486 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: partial_history
+2025-09-09 14:47:55,487 DEBUG   SenderThread:6731 [sender.py:send():391] send: history
+2025-09-09 14:47:55,488 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: summary_record
+2025-09-09 14:47:55,488 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:55,595 ERROR   gpuapple  :6731 [gpu_apple.py:sample():110] GPU stats error: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+Traceback (most recent call last):
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/sdk/internal/system/assets/gpu_apple.py", line 64, in sample
+    subprocess.check_output(command, universal_newlines=True)
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+2025-09-09 14:47:55,610 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: partial_history
+2025-09-09 14:47:55,610 DEBUG   SenderThread:6731 [sender.py:send():391] send: history
+2025-09-09 14:47:55,611 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: summary_record
+2025-09-09 14:47:55,611 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:55,748 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: partial_history
+2025-09-09 14:47:55,751 DEBUG   SenderThread:6731 [sender.py:send():391] send: history
+2025-09-09 14:47:55,751 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: summary_record
+2025-09-09 14:47:55,751 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:55,801 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: partial_history
+2025-09-09 14:47:55,801 DEBUG   SenderThread:6731 [sender.py:send():391] send: history
+2025-09-09 14:47:55,801 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: summary_record
+2025-09-09 14:47:55,801 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:55,822 INFO    Thread-12 :6731 [dir_watcher.py:_on_file_created():271] file/dir created: ./wandb/run-20250909_144746-owzd0aas/files/requirements.txt
+2025-09-09 14:47:55,822 INFO    Thread-12 :6731 [dir_watcher.py:_on_file_created():271] file/dir created: ./wandb/run-20250909_144746-owzd0aas/files/wandb-summary.json
+2025-09-09 14:47:55,822 INFO    Thread-12 :6731 [dir_watcher.py:_on_file_created():271] file/dir created: ./wandb/run-20250909_144746-owzd0aas/files/output.log
+2025-09-09 14:47:55,847 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: partial_history
+2025-09-09 14:47:55,847 DEBUG   SenderThread:6731 [sender.py:send():391] send: history
+2025-09-09 14:47:55,847 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: summary_record
+2025-09-09 14:47:55,848 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:55,939 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: internal_messages
+2025-09-09 14:47:55,967 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: partial_history
+2025-09-09 14:47:55,967 DEBUG   SenderThread:6731 [sender.py:send():391] send: history
+2025-09-09 14:47:55,967 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: summary_record
+2025-09-09 14:47:55,967 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:56,083 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: partial_history
+2025-09-09 14:47:56,083 DEBUG   SenderThread:6731 [sender.py:send():391] send: history
+2025-09-09 14:47:56,084 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: summary_record
+2025-09-09 14:47:56,084 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:56,179 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: partial_history
+2025-09-09 14:47:56,179 DEBUG   SenderThread:6731 [sender.py:send():391] send: history
+2025-09-09 14:47:56,179 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: summary_record
+2025-09-09 14:47:56,179 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:56,199 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: partial_history
+2025-09-09 14:47:56,200 DEBUG   SenderThread:6731 [sender.py:send():391] send: history
+2025-09-09 14:47:56,200 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: summary_record
+2025-09-09 14:47:56,200 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:56,392 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: log_artifact
+2025-09-09 14:47:56,393 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: log_artifact
+2025-09-09 14:47:56,397 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: server_info
+2025-09-09 14:47:56,827 INFO    Thread-12 :6731 [dir_watcher.py:_on_file_modified():288] file/dir modified: ./wandb/run-20250909_144746-owzd0aas/files/wandb-summary.json
+2025-09-09 14:47:57,751 ERROR   gpuapple  :6731 [gpu_apple.py:sample():110] GPU stats error: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+Traceback (most recent call last):
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/sdk/internal/system/assets/gpu_apple.py", line 64, in sample
+    subprocess.check_output(command, universal_newlines=True)
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/wandb/bin/apple_gpu_stats', '--json']' died with <Signals.SIGTRAP: 5>.
+2025-09-09 14:47:57,832 INFO    Thread-12 :6731 [dir_watcher.py:_on_file_modified():288] file/dir modified: ./wandb/run-20250909_144746-owzd0aas/files/output.log
+2025-09-09 14:47:57,910 INFO    wandb-upload_0:6731 [upload_job.py:push():88] Uploaded file /Users/sefunmibodun/Library/Application Support/wandb/artifacts/staging/tmp3bchots9
+2025-09-09 14:47:58,616 INFO    SenderThread:6731 [sender.py:send_request_log_artifact():1537] logged artifact model-owzd0aas - {'id': 'QXJ0aWZhY3Q6MjAyODc4NzE0OA==', 'state': 'PENDING', 'artifactSequence': {'id': 'QXJ0aWZhY3RDb2xsZWN0aW9uOjczNjI1NzgyMQ==', 'latestArtifact': None}}
+2025-09-09 14:47:58,617 DEBUG   SenderThread:6731 [sender.py:send():391] send: telemetry
+2025-09-09 14:47:58,617 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: server_info
+2025-09-09 14:47:58,617 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: status_report
+2025-09-09 14:47:58,753 DEBUG   SenderThread:6731 [sender.py:send():391] send: exit
+2025-09-09 14:47:58,754 INFO    SenderThread:6731 [sender.py:send_exit():598] handling exit code: 0
+2025-09-09 14:47:58,754 INFO    SenderThread:6731 [sender.py:send_exit():600] handling runtime: 11
+2025-09-09 14:47:58,754 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:58,755 INFO    SenderThread:6731 [sender.py:send_exit():606] send defer
+2025-09-09 14:47:58,755 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:47:58,755 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 0
+2025-09-09 14:47:58,756 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:47:58,756 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 0
+2025-09-09 14:47:58,756 INFO    SenderThread:6731 [sender.py:transition_state():626] send defer: 1
+2025-09-09 14:47:58,756 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:47:58,756 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 1
+2025-09-09 14:47:58,756 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:47:58,756 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 1
+2025-09-09 14:47:58,756 INFO    SenderThread:6731 [sender.py:transition_state():626] send defer: 2
+2025-09-09 14:47:58,756 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:47:58,756 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 2
+2025-09-09 14:47:58,756 INFO    HandlerThread:6731 [system_monitor.py:finish():203] Stopping system monitor
+2025-09-09 14:47:58,757 DEBUG   SystemMonitor:6731 [system_monitor.py:_start():172] Starting system metrics aggregation loop
+2025-09-09 14:47:58,757 DEBUG   SystemMonitor:6731 [system_monitor.py:_start():179] Finished system metrics aggregation loop
+2025-09-09 14:47:58,757 INFO    HandlerThread:6731 [interfaces.py:finish():200] Joined cpu monitor
+2025-09-09 14:47:58,757 DEBUG   SystemMonitor:6731 [system_monitor.py:_start():183] Publishing last batch of metrics
+2025-09-09 14:47:58,758 INFO    HandlerThread:6731 [interfaces.py:finish():200] Joined disk monitor
+2025-09-09 14:47:58,759 INFO    HandlerThread:6731 [interfaces.py:finish():200] Joined gpuapple monitor
+2025-09-09 14:47:58,759 INFO    HandlerThread:6731 [interfaces.py:finish():200] Joined memory monitor
+2025-09-09 14:47:58,759 INFO    HandlerThread:6731 [interfaces.py:finish():200] Joined network monitor
+2025-09-09 14:47:58,759 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:47:58,759 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 2
+2025-09-09 14:47:58,759 INFO    SenderThread:6731 [sender.py:transition_state():626] send defer: 3
+2025-09-09 14:47:58,759 DEBUG   SenderThread:6731 [sender.py:send():391] send: telemetry
+2025-09-09 14:47:58,759 DEBUG   SenderThread:6731 [sender.py:send():391] send: stats
+2025-09-09 14:47:58,759 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:47:58,759 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 3
+2025-09-09 14:47:58,759 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:47:58,759 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 3
+2025-09-09 14:47:58,760 INFO    SenderThread:6731 [sender.py:transition_state():626] send defer: 4
+2025-09-09 14:47:58,760 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:47:58,760 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 4
+2025-09-09 14:47:58,760 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:47:58,760 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 4
+2025-09-09 14:47:58,760 INFO    SenderThread:6731 [sender.py:transition_state():626] send defer: 5
+2025-09-09 14:47:58,760 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:47:58,760 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 5
+2025-09-09 14:47:58,760 DEBUG   SenderThread:6731 [sender.py:send():391] send: summary
+2025-09-09 14:47:58,760 INFO    SenderThread:6731 [sender.py:_save_file():1466] saving file wandb-summary.json with policy end
+2025-09-09 14:47:58,761 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:47:58,761 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 5
+2025-09-09 14:47:58,761 INFO    SenderThread:6731 [sender.py:transition_state():626] send defer: 6
+2025-09-09 14:47:58,761 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:47:58,761 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 6
+2025-09-09 14:47:58,761 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:47:58,761 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 6
+2025-09-09 14:47:58,763 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: status_report
+2025-09-09 14:47:58,838 INFO    Thread-12 :6731 [dir_watcher.py:_on_file_modified():288] file/dir modified: ./wandb/run-20250909_144746-owzd0aas/files/wandb-summary.json
+2025-09-09 14:47:58,932 INFO    SenderThread:6731 [sender.py:transition_state():626] send defer: 7
+2025-09-09 14:47:58,932 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:47:58,932 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 7
+2025-09-09 14:47:58,932 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:47:58,932 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 7
+2025-09-09 14:47:59,754 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: poll_exit
+2025-09-09 14:47:59,840 INFO    Thread-12 :6731 [dir_watcher.py:_on_file_modified():288] file/dir modified: ./wandb/run-20250909_144746-owzd0aas/files/config.yaml
+2025-09-09 14:48:01,235 INFO    SenderThread:6731 [sender.py:transition_state():626] send defer: 8
+2025-09-09 14:48:01,235 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: poll_exit
+2025-09-09 14:48:01,235 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:48:01,236 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 8
+2025-09-09 14:48:01,236 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:48:01,236 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 8
+2025-09-09 14:48:01,236 INFO    SenderThread:6731 [sender.py:transition_state():626] send defer: 9
+2025-09-09 14:48:01,236 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:48:01,236 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 9
+2025-09-09 14:48:01,236 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:48:01,237 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 9
+2025-09-09 14:48:01,237 INFO    SenderThread:6731 [dir_watcher.py:finish():358] shutting down directory watcher
+2025-09-09 14:48:01,763 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: poll_exit
+2025-09-09 14:48:01,850 INFO    Thread-12 :6731 [dir_watcher.py:_on_file_modified():288] file/dir modified: ./wandb/run-20250909_144746-owzd0aas/files/output.log
+2025-09-09 14:48:01,851 INFO    SenderThread:6731 [dir_watcher.py:finish():388] scan: ./wandb/run-20250909_144746-owzd0aas/files
+2025-09-09 14:48:01,851 INFO    SenderThread:6731 [dir_watcher.py:finish():402] scan save: ./wandb/run-20250909_144746-owzd0aas/files/requirements.txt requirements.txt
+2025-09-09 14:48:01,852 INFO    SenderThread:6731 [dir_watcher.py:finish():402] scan save: ./wandb/run-20250909_144746-owzd0aas/files/output.log output.log
+2025-09-09 14:48:01,857 INFO    SenderThread:6731 [dir_watcher.py:finish():402] scan save: ./wandb/run-20250909_144746-owzd0aas/files/config.yaml config.yaml
+2025-09-09 14:48:01,857 INFO    SenderThread:6731 [dir_watcher.py:finish():402] scan save: ./wandb/run-20250909_144746-owzd0aas/files/wandb-summary.json wandb-summary.json
+2025-09-09 14:48:01,859 INFO    SenderThread:6731 [dir_watcher.py:finish():402] scan save: ./wandb/run-20250909_144746-owzd0aas/files/conda-environment.yaml conda-environment.yaml
+2025-09-09 14:48:01,861 INFO    SenderThread:6731 [dir_watcher.py:finish():402] scan save: ./wandb/run-20250909_144746-owzd0aas/files/wandb-metadata.json wandb-metadata.json
+2025-09-09 14:48:01,862 INFO    SenderThread:6731 [sender.py:transition_state():626] send defer: 10
+2025-09-09 14:48:01,862 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: poll_exit
+2025-09-09 14:48:01,893 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:48:01,894 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 10
+2025-09-09 14:48:01,895 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:48:01,895 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 10
+2025-09-09 14:48:01,896 INFO    SenderThread:6731 [file_pusher.py:finish():169] shutting down file pusher
+2025-09-09 14:48:02,250 INFO    wandb-upload_1:6731 [upload_job.py:push():130] Uploaded file ./wandb/run-20250909_144746-owzd0aas/files/output.log
+2025-09-09 14:48:02,352 INFO    wandb-upload_3:6731 [upload_job.py:push():130] Uploaded file ./wandb/run-20250909_144746-owzd0aas/files/wandb-summary.json
+2025-09-09 14:48:02,365 INFO    wandb-upload_2:6731 [upload_job.py:push():130] Uploaded file ./wandb/run-20250909_144746-owzd0aas/files/config.yaml
+2025-09-09 14:48:02,411 INFO    wandb-upload_0:6731 [upload_job.py:push():130] Uploaded file ./wandb/run-20250909_144746-owzd0aas/files/requirements.txt
+2025-09-09 14:48:02,421 INFO    wandb-upload_4:6731 [upload_job.py:push():130] Uploaded file ./wandb/run-20250909_144746-owzd0aas/files/conda-environment.yaml
+2025-09-09 14:48:02,627 INFO    Thread-11 (_thread_body):6731 [sender.py:transition_state():626] send defer: 11
+2025-09-09 14:48:02,628 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:48:02,628 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 11
+2025-09-09 14:48:02,629 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:48:02,629 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 11
+2025-09-09 14:48:02,629 INFO    SenderThread:6731 [file_pusher.py:join():175] waiting for file pusher
+2025-09-09 14:48:02,630 INFO    SenderThread:6731 [sender.py:transition_state():626] send defer: 12
+2025-09-09 14:48:02,630 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:48:02,630 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 12
+2025-09-09 14:48:02,630 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:48:02,631 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 12
+2025-09-09 14:48:02,631 INFO    SenderThread:6731 [file_stream.py:finish():601] file stream finish called
+2025-09-09 14:48:02,769 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: poll_exit
+2025-09-09 14:48:02,819 INFO    SenderThread:6731 [file_stream.py:finish():605] file stream finish is done
+2025-09-09 14:48:02,819 INFO    SenderThread:6731 [sender.py:transition_state():626] send defer: 13
+2025-09-09 14:48:02,820 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: poll_exit
+2025-09-09 14:48:02,820 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:48:02,820 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 13
+2025-09-09 14:48:02,821 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:48:02,821 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 13
+2025-09-09 14:48:02,821 INFO    SenderThread:6731 [sender.py:transition_state():626] send defer: 14
+2025-09-09 14:48:02,822 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: defer
+2025-09-09 14:48:02,822 DEBUG   SenderThread:6731 [sender.py:send():391] send: final
+2025-09-09 14:48:02,822 INFO    HandlerThread:6731 [handler.py:handle_request_defer():184] handle defer: 14
+2025-09-09 14:48:02,822 DEBUG   SenderThread:6731 [sender.py:send():391] send: footer
+2025-09-09 14:48:02,822 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: defer
+2025-09-09 14:48:02,822 INFO    SenderThread:6731 [sender.py:send_request_defer():622] handle sender defer: 14
+2025-09-09 14:48:02,823 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: poll_exit
+2025-09-09 14:48:02,823 DEBUG   SenderThread:6731 [sender.py:send_request():418] send_request: poll_exit
+2025-09-09 14:48:02,824 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: internal_messages
+2025-09-09 14:48:02,825 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: get_summary
+2025-09-09 14:48:02,825 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: sampled_history
+2025-09-09 14:48:02,826 DEBUG   HandlerThread:6731 [handler.py:handle_request():158] handle_request: shutdown
+2025-09-09 14:48:02,826 INFO    HandlerThread:6731 [handler.py:finish():880] shutting down handler
+2025-09-09 14:48:03,828 INFO    WriterThread:6731 [datastore.py:close():296] close: ./wandb/run-20250909_144746-owzd0aas/run-owzd0aas.wandb
+2025-09-09 14:48:03,829 INFO    SenderThread:6731 [sender.py:finish():1631] shutting down sender
+2025-09-09 14:48:03,830 INFO    SenderThread:6731 [file_pusher.py:finish():169] shutting down file pusher
+2025-09-09 14:48:03,830 INFO    SenderThread:6731 [file_pusher.py:join():175] waiting for file pusher

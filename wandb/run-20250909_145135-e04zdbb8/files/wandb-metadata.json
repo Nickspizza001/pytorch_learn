@@ -1,0 +1,30 @@
+{
+    "os": "macOS-15.5-arm64-arm-64bit",
+    "python": "3.12.2",
+    "heartbeatAt": "2025-09-09T12:51:36.057895",
+    "startedAt": "2025-09-09T12:51:35.103561",
+    "docker": null,
+    "cuda": null,
+    "args": [],
+    "state": "running",
+    "program": "<python with no main file>",
+    "codePathLocal": null,
+    "host": "Sefunmis-MacBook-Air.local",
+    "username": "sefunmibodun",
+    "executable": "/Users/sefunmibodun/anaconda3/envs/dami/bin/python",
+    "cpu_count": 8,
+    "cpu_count_logical": 8,
+    "disk": {
+        "/": {
+            "total": 228.27386474609375,
+            "used": 224.1134490966797
+        }
+    },
+    "gpuapple": {
+        "type": "arm",
+        "vendor": "Apple"
+    },
+    "memory": {
+        "total": 8.0
+    }
+}

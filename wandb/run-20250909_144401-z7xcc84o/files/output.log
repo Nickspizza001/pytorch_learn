@@ -1,0 +1,36 @@
+GPU available: True (mps), used: True
+GPU available: True (mps), used: True
+TPU available: False, using: 0 TPU cores
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+HPU available: False, using: 0 HPUs
+/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/lightning/pytorch/loggers/wandb.py:396: There is a wandb run already in progress and newly created instances of `WandbLogger` will reuse this run. If this is not desired, call `wandb.finish()` before instantiating `WandbLogger`.
+  | Name    | Type                   | Params | Mode
+-----------------------------------------------------------
+0 | model   | BreastCancerClassifier | 841    | train
+1 | loss_fn | BCEWithLogitsLoss      | 0      | train
+-----------------------------------------------------------
+841       Trainable params
+0         Non-trainable params
+841       Total params
+0.003     Total estimated model params size (MB)
+6         Modules in train mode
+0         Modules in eval mode
+  | Name    | Type                   | Params | Mode
+-----------------------------------------------------------
+0 | model   | BreastCancerClassifier | 841    | train
+1 | loss_fn | BCEWithLogitsLoss      | 0      | train
+-----------------------------------------------------------
+841       Trainable params
+0         Non-trainable params
+841       Total params
+0.003     Total estimated model params size (MB)
+6         Modules in train mode
+0         Modules in eval mode
+/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:424: The 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=7` in the `DataLoader` to improve performance.
+/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:424: The 'train_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=7` in the `DataLoader` to improve performance.
+/Users/sefunmibodun/anaconda3/envs/dami/lib/python3.12/site-packages/lightning/pytorch/loops/fit_loop.py:298: The number of training batches (15) is smaller than the logging interval Trainer(log_every_n_steps=50). Set a lower value for log_every_n_steps if you want to see logs for the training epoch.
+Epoch 9:   0%|          | 0/15 [00:00<?, ?it/s, v_num=c84o, train_loss=0.565, val_loss=0.609]
+`Trainer.fit` stopped: `max_epochs=10` reached.
+
+Epoch 9: 100%|██████████| 15/15 [00:00<00:00, 85.88it/s, v_num=c84o, train_loss=0.581, val_loss=0.602]

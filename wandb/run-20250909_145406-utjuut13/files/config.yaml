@@ -1,0 +1,72 @@
+wandb_version: 1
+
+_wandb:
+  desc: null
+  value:
+    python_version: 3.12.2
+    cli_version: 0.17.7
+    framework: huggingface
+    huggingface_version: 4.42.3
+    is_jupyter_run: true
+    is_kaggle_kernel: false
+    start_time: 1757422446
+    t:
+      1:
+      - 1
+      - 2
+      - 3
+      - 5
+      - 11
+      - 49
+      - 53
+      - 55
+      - 105
+      2:
+      - 1
+      - 2
+      - 3
+      - 5
+      - 11
+      - 49
+      - 53
+      - 55
+      - 105
+      3:
+      - 2
+      - 7
+      - 23
+      - 37
+      - 66
+      4: 3.12.2
+      5: 0.17.7
+      6: 4.42.3
+      8:
+      - 1
+      - 4
+      - 5
+      13: darwin-arm64
+    m:
+    - 1: trainer/global_step
+      6:
+      - 3
+    - 1: val_loss
+      5: 1
+      6:
+      - 1
+    - 1: epoch
+      5: 1
+      6:
+      - 1
+    - 1: train_loss
+      5: 1
+      6:
+      - 1
+hidden_layers:
+  desc: null
+  value: 1
+hidden_neurons:
+  desc: null
+  value: 8
+learning_rate:
+  desc: null
+  value: 0.006632581096105468
